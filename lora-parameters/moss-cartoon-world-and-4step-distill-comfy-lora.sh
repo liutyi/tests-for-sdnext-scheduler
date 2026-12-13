@@ -1,7 +1,7 @@
 # ---- LoRA: Pruna p-qwen-image-2.1 8-step ----
 # Added around every prompt
 PROMPT_PREFIX="toondaal. "
-PROMPT_SUFFIX=" <lora:moss_sft_4step_rank_64_lora_comfyui-fp32:1.0><lora:Cartoon World Moss-bf16:1.3>"
+PROMPT_SUFFIX=" <lora:moss_sft_4step_rank_64_lora_chk00060000_comfyui:1.0><lora:Cartoon World Moss-bf16:1.3>"
 
 # ---- optional overrides of model parameters (uncomment / adjust as needed) ----
 STEPS=4
